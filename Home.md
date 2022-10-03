@@ -1,4 +1,5 @@
-# RAIDHO 라이도 FE WIKI
+# RAIDHO 라이도 FrontEnd
+#### 🛫 프로젝트 기간 : 2022.08.26 - 2022.10.07
 #### 🛫 라이도 서비스 바로가기 [raidho.site](https://raidho.site/)
 
 #### 🌏 소개
