@@ -1,6 +1,6 @@
 # RAIDHO 라이도 FrontEnd
-#### 🛫 프로젝트 기간 : 2022.08.26 - 2022.10.07
-#### 🛫 라이도 서비스 바로가기 [raidho.site](https://raidho.site/)
+- 🛫 프로젝트 기간 : 2022.08.26 - 2022.10.07
+- 🛫 라이도 서비스 바로가기 [raidho.site](https://raidho.site/)
 
 #### 🌏 소개
 > - [서비스소개](https://github.com/project-raidho/raidho_FE/wiki/서비스소개)
@@ -9,7 +9,7 @@
 
 #### 🌏 기획
 > - [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/컨포넌트-정보)
-> - 컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)
+> - [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)
 
 #### 🌏 아키텍처
 > - [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/아키텍처-이미지)
