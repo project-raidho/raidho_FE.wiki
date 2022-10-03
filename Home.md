@@ -12,8 +12,8 @@
 > - [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)
 
 #### 🌏 아키텍처
-> - [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/아키텍처-이미지)
-> - [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/기술적-의사결정)
+> - [아키텍처 이미지](https://github.com/project-raidho/raidho_FE/wiki/아키텍처-이미지)
+> - [기술적 의사결정](https://github.com/project-raidho/raidho_FE/wiki/기술적-의사결정)
 
 #### 🌏 일정
 > - [개발 주요 일정](https://github.com/project-raidho/raidho_FE/wiki/개발-주요-일정)
