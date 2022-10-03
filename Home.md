@@ -8,6 +8,7 @@
 > - [주요 기능](https://github.com/project-raidho/raidho_FE/wiki/주요-기능)
 
 #### 🌏 기획
+> - [API 명세서](https://github.com/project-raidho/raidho_FE/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C)
 > - [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/컨포넌트-정보)
 > - [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)
 
