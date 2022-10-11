@@ -32,7 +32,6 @@
 > - [무한스크롤](https://github.com/project-raidho/raidho_FE/wiki/무한스크롤)
 > - [태그 검색(최근검색기록)](https://github.com/project-raidho/raidho_FE/wiki/태그-검색)
 > - [유효성 검사](https://github.com/project-raidho/raidho_FE/wiki/유효성-검사)
-> - [최근검색어](https://github.com/project-raidho/raidho_FE/wiki/최근검색어)
 > - [반응형](https://github.com/project-raidho/raidho_FE/wiki/반응형)
 
 #### 🌏 모듈화
