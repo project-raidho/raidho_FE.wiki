@@ -35,7 +35,7 @@
 > - [반응형](https://github.com/project-raidho/raidho_FE/wiki/반응형)
 
 #### 🌏 모듈화
-> - [커스텀 모달](https://github.com/project-raidho/raidho_FE/wiki/커스텀 모달)
+> - [커스텀 모달](https://github.com/project-raidho/raidho_FE/wiki/커스텀-모달)
 > - [버튼](https://github.com/project-raidho/raidho_FE/wiki/버튼)
 > - [슬라이드](https://github.com/project-raidho/raidho_FE/wiki/슬라이드)
 > - [인풋](https://github.com/project-raidho/raidho_FE/wiki/인풋)
